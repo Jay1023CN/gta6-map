@@ -1,0 +1,1478 @@
+[
+  {
+    "id": "gtadb-l456",
+    "category": "landmark",
+    "en": "Vice City Sign",
+    "zh": "罪恶城标志",
+    "area": "Vice City",
+    "areaZh": "罪恶城",
+    "x": 3234.75,
+    "y": 5349.04,
+    "source": "https://map.gtadb.org/#VI,L456",
+    "status": "community",
+    "description": {
+      "en": "The hillside sign overlooks the airport area west of central Vice City. Use the runways as a reference when comparing trailer shots with the map.",
+      "zh": "标志位于罪恶城中心以西的机场一带。比对预告画面和地图时，可先用机场跑道作参照。"
+    }
+  },
+  {
+    "id": "gtadb-l36",
+    "category": "venue",
+    "en": "Ocean View Hotel",
+    "zh": "海景酒店",
+    "area": "Vice Beach",
+    "areaZh": "罪恶海滩",
+    "x": 6099.75,
+    "y": 4800.5,
+    "source": "https://map.gtadb.org/#VI,L36",
+    "status": "community",
+    "description": {
+      "en": "Look for the hotel along Shore Drive in Ocean Beach. The waterfront and the row of coastal hotels help distinguish this stretch from Washington Beach farther north.",
+      "zh": "可沿海洋海滩的 Shore Drive 查找酒店。沿海水线和成排的滨海酒店可帮助区分这里与北侧的华盛顿海滩。"
+    }
+  },
+  {
+    "id": "gtadb-l85",
+    "category": "venue",
+    "en": "Vice Museum of Art",
+    "zh": "罪恶城艺术博物馆",
+    "area": "Vice Beach",
+    "areaZh": "罪恶海滩",
+    "x": 6016,
+    "y": 4383,
+    "source": "https://map.gtadb.org/#VI,L85",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l101",
+    "category": "landmark",
+    "en": "Vice Beach Welcome Mural",
+    "zh": "罪恶海滩欢迎壁画",
+    "area": "Vice Beach",
+    "areaZh": "罪恶海滩",
+    "x": 5824.16,
+    "y": 4237.57,
+    "source": "https://map.gtadb.org/#VI,L101",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l120",
+    "category": "transport",
+    "en": "Vice Beach Marina",
+    "zh": "罪恶海滩码头",
+    "area": "Vice Beach",
+    "areaZh": "罪恶海滩",
+    "x": 5798.35,
+    "y": 5175.93,
+    "source": "https://map.gtadb.org/#VI,L120",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l345",
+    "category": "transport",
+    "en": "VCIA Control Tower",
+    "zh": "罪恶城国际机场塔台",
+    "area": "Vice City",
+    "areaZh": "罪恶城",
+    "x": 3933.5,
+    "y": 5507.16,
+    "source": "https://map.gtadb.org/#VI,L345",
+    "status": "community",
+    "description": {
+      "en": "The international airport’s control tower, southwest of central Vice City.",
+      "zh": "罪恶城国际机场的塔台，位于市中心西南侧。"
+    }
+  },
+  {
+    "id": "gtadb-l644",
+    "category": "venue",
+    "en": "The Amalfi",
+    "zh": "阿马尔菲餐厅",
+    "area": "Vice Beach",
+    "areaZh": "罪恶海滩",
+    "x": 6135.05,
+    "y": 4614.87,
+    "source": "https://map.gtadb.org/#VI,L644",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l530",
+    "category": "nature",
+    "en": "Mount Kalaga",
+    "zh": "卡拉加山",
+    "area": "Mount Kalaga",
+    "areaZh": "卡拉加山",
+    "x": 3404.76,
+    "y": 1934.68,
+    "source": "https://map.gtadb.org/#VI,L530",
+    "status": "community",
+    "description": {
+      "en": "The mountain is in the northern uplands on the Yanis V17 map. The railway to the north and Lake Leonida to the south-east are useful reference points.",
+      "zh": "Yanis V17 底图将山体标在北部高地，可用北侧铁路和东南方向的雷奥尼达湖辨认这一带。"
+    },
+    "tip": {
+      "en": "Look for the summit inside the contour rings, north of the highway and west of the ravine trail.",
+      "zh": "在东西向公路以北、溪谷步道以西找一圈圈等高线，山峰点位在等高线内侧。"
+    }
+  },
+  {
+    "id": "gtadb-l1947",
+    "category": "transport",
+    "en": "Railyard",
+    "zh": "拉莫克斯县铁路编组站",
+    "area": "Lummox County",
+    "areaZh": "拉莫克斯县",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1947",
+    "x": 3384.77,
+    "y": 1317.09,
+    "description": {
+      "en": "The community map places this rail yard on a loop north of Mount Kalaga, between the tunnel to the west and the rail bridge to the east.",
+      "zh": "按社区地图，编组站位于卡拉加山北侧的铁路环线上，向西是铁路隧道，向东可沿铁路找到跨河桥。"
+    },
+    "tip": {
+      "en": "Start at the northern rail loop and find the short spur where the tracks split.",
+      "zh": "先找北侧的铁路环线，点位落在几条轨道分出的短支线旁。"
+    }
+  },
+  {
+    "id": "gtadb-l2652",
+    "category": "transport",
+    "en": "Train Tunnel",
+    "zh": "拉莫克斯县铁路隧道",
+    "area": "Lummox County",
+    "areaZh": "拉莫克斯县",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L2652",
+    "x": 3045.11,
+    "y": 1384.83,
+    "description": {
+      "en": "Follow the railway west from the rail yard to the bend north-west of Mount Kalaga.",
+      "zh": "从编组站沿铁路线往西，隧道标在卡拉加山西北侧的铁路弯道附近。"
+    },
+    "tip": {
+      "en": "Look just north-west of the road junction at Redhill, where the track crosses the river bend.",
+      "zh": "先找红岭的公路交汇处，再找西北侧铁路线掠过河道弯曲的位置。"
+    }
+  },
+  {
+    "id": "gtadb-l2654",
+    "category": "transport",
+    "en": "Train Bridge",
+    "zh": "拉莫克斯县铁路桥",
+    "area": "Lummox County",
+    "areaZh": "拉莫克斯县",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L2654",
+    "x": 3821.3,
+    "y": 1445.48,
+    "description": {
+      "en": "This is the river crossing on the railway east of the rail yard on the community map.",
+      "zh": "沿编组站向东的铁路线找，社区底图把这座桥标在铁路与河道的交会处。"
+    },
+    "tip": {
+      "en": "Trace the railway east from the rail yard to the first north–south blue river it crosses.",
+      "zh": "沿编组站东侧的铁路走，找到和南北向蓝色河道相交的位置。"
+    }
+  },
+  {
+    "id": "gtadb-l1341",
+    "category": "nature",
+    "en": "Canyon",
+    "zh": "凯利县峡谷",
+    "area": "Kelly County",
+    "areaZh": "凯利县",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1341",
+    "x": 2624.85,
+    "y": 2556.63,
+    "description": {
+      "en": "This canyon reference lies south-west of Mount Kalaga, near the railway bend in Kelly County.",
+      "zh": "峡谷点位在卡拉加山西南侧，靠近凯利县一处铁路弯道。"
+    },
+    "tip": {
+      "en": "Zoom in on the bend where the railway crosses Route 32. In the reference image, look for the road between two rock faces.",
+      "zh": "放大铁路与 32 号公路相交的弯道。参考图里，峡谷公路夹在两面岩壁之间。"
+    }
+  },
+  {
+    "id": "gtadb-l1000",
+    "category": "nature",
+    "en": "Lake Leonida",
+    "zh": "雷奥尼达湖",
+    "area": "Leonard County",
+    "areaZh": "伦纳德县",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1000",
+    "x": 4132.42,
+    "y": 2754.04,
+    "description": {
+      "en": "The community map shows the lake east of Ambrosia and south-east of Mount Kalaga.",
+      "zh": "在社区底图上，雷奥尼达湖位于安布罗西亚以东、卡拉加山东南侧，可用湖的轮廓辨认周边区域。"
+    },
+    "tip": {
+      "en": "Use the broad blue shoreline just east of the Ambrosia street grid. A road follows the east bank.",
+      "zh": "安布罗西亚网格街区东侧就是大片湖面，东岸有一条沿湖公路。"
+    }
+  },
+  {
+    "id": "gtadb-l538",
+    "category": "transport",
+    "en": "Port Gellhorn Train Station",
+    "zh": "盖尔霍恩港火车站",
+    "area": "Port Gellhorn",
+    "areaZh": "盖尔霍恩港",
+    "x": 1818.48,
+    "y": 3308.98,
+    "source": "https://map.gtadb.org/#VI,L538",
+    "status": "community",
+    "description": {
+      "en": "Look for the station near the railway through Port Gellhorn. The smokestack and the town’s welcome sign are separate reference points nearby.",
+      "zh": "火车站位于穿过盖尔霍恩港的铁路线附近。可结合周围的烟囱和港口欢迎标志交叉定位。"
+    }
+  },
+  {
+    "id": "gtadb-l959",
+    "category": "landmark",
+    "en": "Welcome to Port Gellhorn Sign",
+    "zh": "盖尔霍恩港欢迎标志",
+    "area": "Port Gellhorn",
+    "areaZh": "盖尔霍恩港",
+    "x": 1973.5,
+    "y": 3694.26,
+    "source": "https://map.gtadb.org/#VI,L959",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l302",
+    "category": "landmark",
+    "en": "Port Gellhorn Smokestack",
+    "zh": "盖尔霍恩港烟囱",
+    "area": "Port Gellhorn",
+    "areaZh": "盖尔霍恩港",
+    "x": 1943.62,
+    "y": 3414.88,
+    "source": "https://map.gtadb.org/#VI,L302",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l317",
+    "category": "transport",
+    "en": "Bocamar Bridge",
+    "zh": "博卡马尔大桥",
+    "area": "Port Gellhorn",
+    "areaZh": "盖尔霍恩港",
+    "x": 1755.32,
+    "y": 2838.36,
+    "source": "https://map.gtadb.org/#VI,L317",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l2620",
+    "category": "nature",
+    "en": "Bocamar Bay",
+    "zh": "博卡马尔湾",
+    "area": "Port Gellhorn",
+    "areaZh": "盖尔霍恩港",
+    "x": 1650.9,
+    "y": 2881.8,
+    "source": "https://map.gtadb.org/#VI,L2620",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l310",
+    "category": "venue",
+    "en": "Hank’s Waffles",
+    "zh": "汉克华夫饼店",
+    "area": "Port Gellhorn",
+    "areaZh": "盖尔霍恩港",
+    "x": 2026.4,
+    "y": 2857.14,
+    "source": "https://map.gtadb.org/#VI,L310",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l832",
+    "category": "landmark",
+    "en": "Ambrosia Police Department",
+    "zh": "安布罗西亚警察局",
+    "area": "Ambrosia",
+    "areaZh": "安布罗西亚",
+    "x": 3700.58,
+    "y": 2986.92,
+    "source": "https://map.gtadb.org/#VI,L832",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l512",
+    "category": "venue",
+    "en": "Thrillbilly Mud Club",
+    "zh": "Thrillbilly 泥地俱乐部",
+    "area": "Kelly County",
+    "areaZh": "凯利县",
+    "x": 3116.71,
+    "y": 2741.85,
+    "source": "https://map.gtadb.org/#VI,L512",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l625",
+    "category": "landmark",
+    "en": "Grassrivers Visitor Center",
+    "zh": "草河游客中心",
+    "area": "Grassrivers",
+    "areaZh": "草河",
+    "x": 3784.64,
+    "y": 7498.06,
+    "source": "https://map.gtadb.org/#VI,L625",
+    "status": "community",
+    "description": {
+      "en": "The visitor-center marker gives you a reference point in the southern wetlands. Compare the shoreline and channels with the Grassrivers gallery.",
+      "zh": "游客中心可作为南部湿地的地图参照。可比对草河图集里的岸线和水道。"
+    }
+  },
+  {
+    "id": "gtadb-l326",
+    "category": "transport",
+    "en": "Brian’s Boat Works & Marina",
+    "zh": "布莱恩船厂与码头",
+    "area": "Leonida Keys",
+    "areaZh": "雷奥尼达群岛",
+    "x": 3842.66,
+    "y": 8049.74,
+    "source": "https://map.gtadb.org/#VI,L326",
+    "status": "community",
+    "description": {
+      "en": "The community places Brian Heder’s boatyard on Key Lento. Use the coastline and nearby workshop marker to orient yourself in the Keys.",
+      "zh": "社区将布莱恩·赫德的船厂定位在 Key Lento。可用海岸线和附近的工坊标点，在雷奥尼达群岛上交叉定位。"
+    }
+  },
+  {
+    "id": "gtadb-l1421",
+    "category": "venue",
+    "en": "Brian’s Marina Workshop",
+    "zh": "布莱恩码头工坊",
+    "area": "Leonida Keys",
+    "areaZh": "雷奥尼达群岛",
+    "x": 3843.39,
+    "y": 8077.54,
+    "source": "https://map.gtadb.org/#VI,L1421",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l1362",
+    "category": "landmark",
+    "en": "Catalan Key Lighthouse",
+    "zh": "卡塔兰岛灯塔",
+    "area": "Catalan Key",
+    "areaZh": "卡塔兰岛",
+    "x": 4920.79,
+    "y": 6545.6,
+    "source": "https://map.gtadb.org/#VI,L1362",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l187",
+    "category": "venue",
+    "en": "Sahara Arena",
+    "zh": "撒哈拉竞技场",
+    "area": "Vice City",
+    "areaZh": "罪恶都市",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L187",
+    "x": 4968.52,
+    "y": 4905.04,
+    "description": {
+      "en": "A downtown waterfront arena visible in Rockstar’s nighttime city panorama. The pin sits on the arena footprint in the V17 community map.",
+      "zh": "Rockstar 的城市夜景里可见这座市中心滨水竞技场。标点落在 V17 社区底图的竞技场轮廓内。"
+    }
+  },
+  {
+    "id": "gtadb-l324",
+    "category": "venue",
+    "en": "Hotel Valetta",
+    "zh": "瓦莱塔酒店",
+    "area": "Vice Beach",
+    "areaZh": "罪恶海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L324",
+    "x": 6017.97,
+    "y": 4313.32,
+    "description": {
+      "en": "A Vice Beach hotel identified from the canal-side pool terrace in Rockstar’s Vice City screenshots.",
+      "zh": "位于罪恶海滩的酒店。Rockstar 的罪恶都市截图中，临运河的泳池露台可作为辨认参照。"
+    }
+  },
+  {
+    "id": "gtadb-l325",
+    "category": "venue",
+    "en": "The Rusty Anchor",
+    "zh": "锈锚酒吧",
+    "area": "Key Lento",
+    "areaZh": "伦托岛",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L325",
+    "x": 3984.22,
+    "y": 7748.46,
+    "description": {
+      "en": "A roadside waterfront bar on Key Lento. Rockstar has shown its interior in Leonida Keys promotional screenshots.",
+      "zh": "伦托岛上的滨水路边酒吧。Rockstar 的雷奥奈达群岛宣传截图展示了酒吧内部。"
+    }
+  },
+  {
+    "id": "gtadb-l1340",
+    "category": "nature",
+    "en": "\"Maple Syrup Hill\"",
+    "zh": "枫糖丘",
+    "area": "Lummox County",
+    "areaZh": "拉莫克斯县",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1340",
+    "x": 2471.02,
+    "y": 1962.05,
+    "description": {
+      "en": "This community-named hill sits west of Mount Kalaga, by the roads along the park’s western edge.",
+      "zh": "这是社区采用的地名，标在卡拉加山以西、靠近公园西缘的道路旁。"
+    },
+    "tip": {
+      "en": "Find the rail line and Route 16 running roughly north–south. The hill is on the west side of Route 16, just east of the tracks.",
+      "zh": "找到大致南北走向的铁路和 16 号公路，丘陵在公路西侧、铁路东侧。"
+    }
+  },
+  {
+    "id": "gtadb-l3305",
+    "category": "nature",
+    "en": "\"Mount Redhill\"",
+    "zh": "红岭山",
+    "area": "Lummox County",
+    "areaZh": "拉莫克斯县",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L3305",
+    "x": 3609.72,
+    "y": 1589.47,
+    "description": {
+      "en": "The community map puts this upland north of Mount Kalaga and east of the rail yard.",
+      "zh": "社区底图把这一处高地标在卡拉加山以北、铁路编组站以东。"
+    },
+    "tip": {
+      "en": "Look just south-east of the small lake near Redhill, above the curving road.",
+      "zh": "找红岭旁的小湖，山地标记在湖的东南方、公路弯道上侧。"
+    }
+  },
+  {
+    "id": "gtadb-l655",
+    "category": "transport",
+    "en": "Train Bridge",
+    "zh": "凯利县峡谷铁路桥",
+    "area": "Kelly County",
+    "areaZh": "凯利县",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L655",
+    "x": 2580.2,
+    "y": 2564.6,
+    "description": {
+      "en": "Look for the railway crossing just west of the canyon reference point.",
+      "zh": "顺着峡谷西侧的铁路线，可找到社区底图标出的这座桥。"
+    },
+    "tip": {
+      "en": "Look for the railway crossing the road just west of the canyon pin.",
+      "zh": "峡谷点位往西一点，找跨过 32 号公路的铁路线。"
+    }
+  },
+  {
+    "id": "gtadb-l3398",
+    "category": "venue",
+    "en": "Jacob's Tavern",
+    "zh": "雅各布酒馆",
+    "area": "Millport",
+    "areaZh": "米尔波特",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L3398",
+    "x": 4590.28,
+    "y": 1875.19,
+    "description": {
+      "en": "GTADB places this tavern on the south-west side of Millport.",
+      "zh": "GTADB 将这间酒馆标在米尔波特西南一带。"
+    },
+    "tip": {
+      "en": "Zoom in on the diagonal road entering Millport from the south-west. The pin sits along that approach.",
+      "zh": "放大米尔波特西南方斜着进镇的公路，酒馆点位就在这条入城道路上。"
+    }
+  },
+  {
+    "id": "gtadb-l1566",
+    "category": "transport",
+    "en": "Sundown Private Airfield",
+    "zh": "日落私人机场",
+    "area": "Waning Sands",
+    "areaZh": "衰沙镇",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1566",
+    "x": 4711.35,
+    "y": 2940.17,
+    "description": {
+      "en": "The community map labels the airfield east of Lake Leonida, north-west of Waning Sands.",
+      "zh": "社区底图标出的机场位于雷奥尼达湖以东、衰沙镇西北侧。"
+    },
+    "tip": {
+      "en": "Find the pale runway strip next to the blue drainage channel on the north-west side of Waning Sands.",
+      "zh": "在衰沙镇西北侧找贴着蓝色水渠的浅色跑道。"
+    }
+  },
+  {
+    "id": "gtadb-l281",
+    "category": "venue",
+    "en": "Gellhorn International Raceway",
+    "zh": "盖尔霍恩国际赛车场",
+    "area": "Port Gellhorn",
+    "areaZh": "盖尔霍恩港",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L281",
+    "x": 1753.35,
+    "y": 3957.28,
+    "description": {
+      "en": "A raceway reference on the south side of the Port Gellhorn area.",
+      "zh": "赛车场点位在盖尔霍恩港区域的南侧。"
+    }
+  },
+  {
+    "id": "gtadb-l186",
+    "category": "venue",
+    "en": "Galina Ballet Opera House",
+    "zh": "加琳娜芭蕾歌剧院",
+    "area": "Vice City",
+    "areaZh": "罪恶都市",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L186",
+    "x": 4866.13,
+    "y": 4757.48,
+    "description": {
+      "en": "The theatre is marked north-west of Sahara Arena in the downtown area.",
+      "zh": "歌剧院标在市中心一带，位于撒哈拉竞技场西北侧。"
+    }
+  },
+  {
+    "id": "gtadb-l196",
+    "category": "venue",
+    "en": "Fleeca Field",
+    "zh": "弗利卡球场",
+    "area": "Vice City",
+    "areaZh": "罪恶都市",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L196",
+    "x": 4317.21,
+    "y": 4600.87,
+    "description": {
+      "en": "The stadium is west of the downtown waterfront and south-west of the namesake metro station.",
+      "zh": "球场位于市中心滨水区以西、同名地铁站的西南侧。"
+    }
+  },
+  {
+    "id": "gtadb-l197",
+    "category": "transport",
+    "en": "Fleeca Field Metro Station",
+    "zh": "弗利卡球场地铁站",
+    "area": "Vice City",
+    "areaZh": "罪恶都市",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L197",
+    "x": 4354.25,
+    "y": 4530.93,
+    "description": {
+      "en": "The metro station is marked on the north-east side of Fleeca Field.",
+      "zh": "地铁站标在弗利卡球场的东北侧。"
+    }
+  },
+  {
+    "id": "gtadb-l127",
+    "category": "venue",
+    "en": "Tennis Stadium",
+    "zh": "卡塔兰岛网球场馆",
+    "area": "Catalan Key",
+    "areaZh": "卡塔兰岛",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L127",
+    "x": 4965.4,
+    "y": 6052.92,
+    "description": {
+      "en": "GTADB marks the main tennis stadium north of the lighthouse on Catalan Key.",
+      "zh": "GTADB 标出的主网球场馆在卡塔兰岛灯塔以北。"
+    }
+  },
+  {
+    "id": "gtadb-l328",
+    "category": "venue",
+    "en": "Key Lento Marina Club",
+    "zh": "伦托岛码头俱乐部",
+    "area": "Key Lento",
+    "areaZh": "伦托岛",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L328",
+    "x": 3828.9,
+    "y": 8011.09,
+    "description": {
+      "en": "The club is marked on the waterfront near Brian’s Boat Works & Marina.",
+      "zh": "俱乐部标在伦托岛的滨水地带，靠近布莱恩船厂与码头。"
+    }
+  },
+  {
+    "id": "gtadb-l1570",
+    "category": "venue",
+    "en": "Boone Speedway",
+    "zh": "布恩赛车场",
+    "area": "Hamlet",
+    "areaZh": "哈姆雷特",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1570",
+    "x": 3574.14,
+    "y": 6807.84,
+    "description": {
+      "en": "The track is marked west of the clustered town landmarks in Hamlet.",
+      "zh": "赛车场标在哈姆雷特镇上几处聚集地标的西侧。"
+    }
+  },
+  {
+    "id": "gtadb-l802",
+    "category": "transport",
+    "en": "Kelly County Train Tunnel",
+    "zh": "凯利县铁路隧道",
+    "area": "Kelly County",
+    "areaZh": "凯利县",
+    "x": 2432.46,
+    "y": 2485.58,
+    "source": "https://map.gtadb.org/#VI,L802",
+    "status": "community",
+    "description": {
+      "en": "A tunnel on the western approach to the Kelly County canyon.",
+      "zh": "位于凯利县峡谷西侧的铁路隧道。"
+    },
+    "tip": {
+      "en": "Follow the railway north-west from the canyon crossing to the next wide bend.",
+      "zh": "从峡谷铁路桥往西北沿轨道找，隧道标在下一个大弯附近。"
+    }
+  },
+  {
+    "id": "gtadb-l2494",
+    "category": "nature",
+    "en": "Lake near Redhill",
+    "zh": "红岭旁无名湖",
+    "area": "Lummox County",
+    "areaZh": "拉莫克斯县",
+    "x": 3450.91,
+    "y": 1488.13,
+    "source": "https://map.gtadb.org/#VI,L2494",
+    "status": "community",
+    "description": {
+      "en": "A small unnamed lake below the northern railway loop on the community map.",
+      "zh": "社区底图上北部铁路环线内侧的一处无名小湖。"
+    },
+    "tip": {
+      "en": "Find the blue water just east of Redhill. The railway curves around its south edge.",
+      "zh": "在红岭以东找一小片蓝色水面，铁路从它的南缘绕过。"
+    }
+  },
+  {
+    "id": "gtadb-l2939",
+    "category": "transport",
+    "en": "Mount Kalaga Footbridge",
+    "zh": "卡拉加山溪谷步行桥",
+    "area": "Lummox County",
+    "areaZh": "拉莫克斯县",
+    "x": 3678.61,
+    "y": 2098.8,
+    "source": "https://map.gtadb.org/#VI,L2939",
+    "status": "community",
+    "description": {
+      "en": "GTADB places the footbridge over the stream on the south-east side of Mount Kalaga.",
+      "zh": "GTADB 将这座步行桥标在卡拉加山东南侧的溪谷。"
+    },
+    "tip": {
+      "en": "Find the dashed trail where it follows the stream north of the highway bridge.",
+      "zh": "从公路桥顺溪往北，找贴着河道走的虚线步道。"
+    }
+  },
+  {
+    "id": "gtadb-l1563",
+    "category": "landmark",
+    "en": "Mount Kalaga East Dam",
+    "zh": "卡拉加山东侧水坝",
+    "area": "Lummox County",
+    "areaZh": "拉莫克斯县",
+    "x": 3681.16,
+    "y": 1707.83,
+    "source": "https://map.gtadb.org/#VI,L1563",
+    "status": "community",
+    "tip": {
+      "en": "On the V17 map, follow the road around the north-east edge of the reservoir east of the mountain.",
+      "zh": "先找卡拉加山东侧的水库，再沿着水库东北岸弯过去的公路找。"
+    }
+  },
+  {
+    "id": "gtadb-l314",
+    "category": "landmark",
+    "en": "Port Gellhorn Water Tower",
+    "zh": "盖尔霍恩港水塔",
+    "area": "Port Gellhorn",
+    "areaZh": "盖尔霍恩港",
+    "x": 1931.25,
+    "y": 2846.25,
+    "source": "https://map.gtadb.org/#VI,L314",
+    "status": "community",
+    "tip": {
+      "en": "Find the inlet east of Bocamar Bridge. The pin is on the shore, west of the main junction.",
+      "zh": "先找博卡马尔大桥以东的内湾，水塔标在路口以西的岸边。"
+    }
+  },
+  {
+    "id": "gtadb-l657",
+    "category": "landmark",
+    "en": "Ambrosia Water Tower",
+    "zh": "安布罗西亚水塔",
+    "area": "Ambrosia",
+    "areaZh": "安布罗西亚",
+    "x": 3647.95,
+    "y": 2999.13,
+    "source": "https://map.gtadb.org/#VI,L657",
+    "status": "community",
+    "tip": {
+      "en": "Look between the railway through town and the channel that runs along Lake Leonida.",
+      "zh": "在穿城铁路和雷奥尼达湖西侧水渠之间找，点位在北边几排街区里。"
+    }
+  },
+  {
+    "id": "gtadb-l825",
+    "category": "transport",
+    "en": "North Key Lento Bridge",
+    "zh": "伦托岛北侧跨海桥",
+    "area": "Key Lento",
+    "areaZh": "伦托岛",
+    "x": 3973.73,
+    "y": 7504.32,
+    "source": "https://map.gtadb.org/#VI,L825",
+    "status": "community",
+    "tip": {
+      "en": "Follow Route 1 north from Key Lento. This pin is on the long crossing between the small islands.",
+      "zh": "从伦托岛沿 1 号公路北上，这个点在小岛之间的长跨海路段上。"
+    }
+  },
+  {
+    "id": "gtadb-l1536",
+    "category": "venue",
+    "en": "Arrow Gas Station",
+    "zh": "Arrow 加油站",
+    "area": "Key Lento",
+    "areaZh": "伦托岛",
+    "x": 4046.14,
+    "y": 7732.61,
+    "source": "https://map.gtadb.org/#VI,L1536",
+    "status": "community",
+    "tip": {
+      "en": "Follow Route 1 south off the bridge. The pin is on the west side of the road where it enters town.",
+      "zh": "沿 1 号公路下桥往南，进镇后看公路西侧靠水的街区。"
+    }
+  },
+  {
+    "id": "gtadb-l381",
+    "category": "landmark",
+    "en": "Ocean Beach Lifeguard Tower",
+    "zh": "海洋海滩救生塔",
+    "area": "Ocean Beach",
+    "areaZh": "海洋海滩",
+    "x": 6236.3,
+    "y": 4621.0,
+    "source": "https://map.gtadb.org/#VI,L381",
+    "status": "community",
+    "tip": {
+      "en": "Look on the sand just south of the pier jutting east into the water.",
+      "zh": "先找向东伸进海里的栈桥，往南一点的沙滩上就是参考点。"
+    }
+  },
+  {
+    "id": "v17-millport",
+    "category": "landmark",
+    "en": "Millport",
+    "zh": "米尔波特",
+    "area": "Northern Leonida",
+    "areaZh": "雷奥奈达北部",
+    "x": 4705,
+    "y": 1812,
+    "source": "https://raw.githubusercontent.com/rolux/gtadb.org/6acc1b555ed68255078b850f5d4a984610fa1910/maps/tiles/6/yanis,17/4/4,18,30.jpg",
+    "status": "community",
+    "description": {
+      "en": "A coastal settlement east of Mount Kalaga, between the railway and the shoreline.",
+      "zh": "卡拉加山东侧的沿海聚落，位于铁路和海岸之间。"
+    },
+    "tip": {
+      "en": "Follow the road north-east from Jacob’s Tavern to the grey built-up area between the railway and the shoreline.",
+      "zh": "从雅各布酒馆沿公路往东北，找铁路和海岸间的灰色建成区。"
+    }
+  },
+  {
+    "id": "v17-hyde-island",
+    "en": "Hyde Island",
+    "zh": "海德岛",
+    "x": 3760,
+    "y": 600,
+    "source": "https://map.gtadb.org/#VI,L3384",
+    "description": {
+      "en": "The hook-shaped island north of the mainland. Rockstar’s map labels it Hyde Island. The community map previously used North Ronaldsay.",
+      "zh": "大陆北侧的钩形岛。R 星底图标作 Hyde Island，旧社区地图用过 North Ronaldsay。"
+    },
+    "category": "nature",
+    "area": "Northern Leonida",
+    "areaZh": "雷奥奈达北部",
+    "status": "community"
+  },
+  {
+    "id": "v17-frampton-islands",
+    "en": "Frampton Islands",
+    "zh": "弗兰普顿群岛",
+    "x": 4292.97,
+    "y": 995.83,
+    "source": "https://map.gtadb.org/#VI,L1855",
+    "description": {
+      "en": "The island group southeast of Hyde Island. The pin sits on the main island.",
+      "zh": "海德岛东南侧的岛群。图钉位于群岛的大岛上。"
+    },
+    "category": "nature",
+    "area": "Northern Leonida",
+    "areaZh": "雷奥奈达北部",
+    "status": "community"
+  },
+  {
+    "id": "gtadb-l1551",
+    "category": "nature",
+    "en": "Tortoise Lake",
+    "zh": "龟湖",
+    "area": "Capri",
+    "areaZh": "卡普里",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1551",
+    "x": 1865.87,
+    "y": 4949.49,
+    "tip": {
+      "en": "In Capri, look for the round lake just south of the channel.",
+      "zh": "在卡普里找水道南侧、被街区围住的圆形湖泊。"
+    }
+  },
+  {
+    "id": "gtadb-l1920",
+    "category": "nature",
+    "en": "Moreau River",
+    "zh": "莫罗河",
+    "area": "Bonanza",
+    "areaZh": "博南扎",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1920",
+    "x": 3985.65,
+    "y": 1300.46,
+    "tip": {
+      "en": "At the pin, the river bends just south of the main road.",
+      "zh": "图钉标在主路南侧的河湾。"
+    }
+  },
+  {
+    "id": "gtadb-l2653",
+    "category": "nature",
+    "en": "Saint Attaway Islands",
+    "zh": "圣阿塔韦群岛",
+    "area": "Bonanza",
+    "areaZh": "博南扎",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L2653",
+    "x": 3541.52,
+    "y": 865.81,
+    "tip": {
+      "en": "Look for the cluster of small islands off Bonanza’s northern coast.",
+      "zh": "到博南扎北面的海湾，找岸外成片的小岛。"
+    }
+  },
+  {
+    "id": "gtadb-l25",
+    "category": "venue",
+    "en": "Dominion Hotel",
+    "zh": "多米尼恩酒店",
+    "area": "Vice Beach",
+    "areaZh": "罪恶海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L25",
+    "x": 6124.08,
+    "y": 4663.94,
+    "tip": {
+      "en": "On Shore Drive in Ocean Beach, look for the narrow hotel footprint on the inland side of the street.",
+      "zh": "在海洋海滩沿 Shore Drive 找路西侧的狭长酒店楼。"
+    }
+  },
+  {
+    "id": "gtadb-l218",
+    "category": "transport",
+    "en": "VCIA Metro Mover Station",
+    "zh": "罪恶城国际机场轻轨站",
+    "area": "Vice City",
+    "areaZh": "罪恶城",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L218",
+    "x": 4342.32,
+    "y": 5265.51,
+    "tip": {
+      "en": "Look for the station icon by the elevated line at the airport terminal.",
+      "zh": "放大机场航站楼，在高架线路旁找车站图标。"
+    }
+  },
+  {
+    "id": "gtadb-l422",
+    "category": "transport",
+    "en": "Rivo Bridge",
+    "zh": "里沃大桥",
+    "area": "Rialto Islands",
+    "areaZh": "里亚尔托群岛",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L422",
+    "x": 5066.74,
+    "y": 4586.43,
+    "tip": {
+      "en": "The road over the channel is labeled Rivo Bridge on V17.",
+      "zh": "放大里亚尔托群岛，在横跨水道的公路上找 Rivo Bridge 字样。"
+    }
+  },
+  {
+    "id": "gtadb-l441",
+    "category": "transport",
+    "en": "Vice City Arts Center Metro Station",
+    "zh": "罪恶城艺术中心轻轨站",
+    "area": "Vice City",
+    "areaZh": "罪恶城",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L441",
+    "x": 4841.39,
+    "y": 4735.69,
+    "tip": {
+      "en": "Follow the elevated line to the station just south of NE 9th Street.",
+      "zh": "沿高架轻轨找，车站在东北 9 街以南。"
+    }
+  },
+  {
+    "id": "gtadb-l533",
+    "category": "venue",
+    "en": "Leaf Links Golf Club",
+    "zh": "叶环高尔夫俱乐部",
+    "area": "Vice-Dale County",
+    "areaZh": "罪恶戴尔县",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L533",
+    "x": 5408.91,
+    "y": 3876.63,
+    "tip": {
+      "en": "Look for the large golf course label beside the winding water on V17.",
+      "zh": "在底图找叶环高尔夫球场字样，球场旁有一段弯曲的水道。"
+    }
+  },
+  {
+    "id": "gtadb-l540",
+    "category": "transport",
+    "en": "Tequesta Retreat Bridge",
+    "zh": "特奎斯塔度假区大桥",
+    "area": "Vice City",
+    "areaZh": "罪恶城",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L540",
+    "x": 4890.08,
+    "y": 5668.68,
+    "tip": {
+      "en": "Follow the road from Tequesta Retreat across the water.",
+      "zh": "从特奎斯塔度假区沿公路走到跨水道的桥。"
+    }
+  },
+  {
+    "id": "gtadb-l634",
+    "category": "nature",
+    "en": "Vice River",
+    "zh": "罪恶河",
+    "area": "Vice City",
+    "areaZh": "罪恶城",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L634",
+    "x": 4487.2,
+    "y": 5232.01,
+    "tip": {
+      "en": "The marker sits in the channel just north of the road crossing.",
+      "zh": "点位在公路跨河处以北的水道里。"
+    }
+  },
+  {
+    "id": "gtadb-l1061",
+    "category": "transport",
+    "en": "Catalan Boulevard Bridge",
+    "zh": "卡塔兰大道桥",
+    "area": "Vice City",
+    "areaZh": "罪恶城",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1061",
+    "x": 4870.86,
+    "y": 5460.02,
+    "tip": {
+      "en": "Look for the road crossing beside the loop ramp.",
+      "zh": "桥边有一段环形匝道，可用它辨认跨水道的路段。"
+    }
+  },
+  {
+    "id": "gtadb-l1064",
+    "category": "venue",
+    "en": "Capri City Jackals Stadium",
+    "zh": "卡普里胡狼队体育场",
+    "area": "Capri",
+    "areaZh": "卡普里",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1064",
+    "x": 1915.41,
+    "y": 5225.33,
+    "tip": {
+      "en": "Look for the oval track just east of the road carrying Routes 183 and 82.",
+      "zh": "在标着 183 号和 82 号的公路东侧找椭圆形跑道。"
+    }
+  },
+  {
+    "id": "gtadb-l1257",
+    "category": "transport",
+    "en": "Tequesta Station",
+    "zh": "特奎斯塔站",
+    "area": "Vice City",
+    "areaZh": "罪恶城",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1257",
+    "x": 4670.73,
+    "y": 5726.83,
+    "tip": {
+      "en": "Look for the station symbol just west of the Route 3 shield.",
+      "zh": "在 3 号公路路牌西侧找车站图标。"
+    }
+  },
+  {
+    "id": "gtadb-l1339",
+    "category": "transport",
+    "en": "Star Island Bridge",
+    "zh": "星岛大桥",
+    "area": "Vice-Dale County",
+    "areaZh": "罪恶戴尔县",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1339",
+    "x": 5458.58,
+    "y": 5026.94,
+    "tip": {
+      "en": "The straight north–south bridge branches off the causeway to the south.",
+      "zh": "从南侧东西向堤道转上笔直的南北向跨海桥。"
+    }
+  },
+  {
+    "id": "gtadb-l1568",
+    "category": "transport",
+    "en": "Airfield",
+    "zh": "马里亚纳县小机场",
+    "area": "Mariana County",
+    "areaZh": "马里亚纳县",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1568",
+    "x": 3066.76,
+    "y": 6578.54,
+    "tip": {
+      "en": "Find the short southwest–northeast runway just south of the shore.",
+      "zh": "在岸线以南找一条西南至东北向的短跑道。"
+    }
+  },
+  {
+    "id": "gtadb-l1863",
+    "category": "transport",
+    "en": "Drawbridge",
+    "zh": "卡普里开启桥",
+    "area": "Capri",
+    "areaZh": "卡普里",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1863",
+    "x": 1554.49,
+    "y": 4834.27,
+    "tip": {
+      "en": "Follow the east–west road over the short channel at Capri.",
+      "zh": "沿卡普里的东西向公路找跨过狭窄水道的一段。"
+    }
+  },
+  {
+    "id": "gtadb-l354",
+    "category": "transport",
+    "en": "Goose Key Naval Air Station",
+    "zh": "鹅礁岛海军航空站",
+    "area": "Leonida Keys",
+    "areaZh": "雷奥奈达群岛",
+    "x": 1641.75,
+    "y": 8321.43,
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L354",
+    "description": {
+      "en": "Rockstar’s map labels the air station Mile Zero Air Station. It sits on Goose Key at the southwestern end of the Leonida Keys.",
+      "zh": "在雷奥奈达群岛西南端的鹅礁岛。官方底图将航空站标为 Mile Zero Air Station。"
+    },
+    "tip": {
+      "en": "Look near the intersection of the two runways, west of the island’s main road.",
+      "zh": "沿岛上主路往西看，标记在两条跑道交叉处附近。"
+    }
+  },
+  {
+    "id": "v17-vice-city-airport",
+    "category": "transport",
+    "en": "Vice City International Airport",
+    "zh": "罪恶城国际机场",
+    "area": "Vice City",
+    "areaZh": "罪恶城",
+    "x": 3820,
+    "y": 5420,
+    "status": "community",
+    "source": "https://raw.githubusercontent.com/rolux/gtadb.org/6acc1b555ed68255078b850f5d4a984610fa1910/maps/tiles/6/yanis,17/4/4,33,26.jpg",
+    "description": {
+      "en": "The terminal sits between the east–west runway to the north and the diagonal runway to the southwest. The people mover station is on the eastern side of the airport.",
+      "zh": "航站楼在北侧东西向跑道和西南侧斜跑道之间，轻轨站在机场东侧。"
+    },
+    "tip": {
+      "en": "Start at the terminal concourses, then open the nearby control tower or people mover station to get your bearings.",
+      "zh": "先找标记旁的航站楼指廊，再点开附近的塔台或轻轨站定位。"
+    }
+  },
+  {
+    "id": "gtadb-l32",
+    "category": "venue",
+    "en": "Hotel Dixon",
+    "zh": "迪克森酒店",
+    "area": "Vice Beach",
+    "areaZh": "罪恶海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L32",
+    "x": 6106.75,
+    "y": 4751.5
+  },
+  {
+    "id": "gtadb-l309",
+    "category": "venue",
+    "en": "Easy Inn Motel",
+    "zh": "Easy Inn 汽车旅馆",
+    "area": "Port Gellhorn",
+    "areaZh": "盖尔霍恩港",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L309",
+    "x": 2066.75,
+    "y": 2934.0
+  },
+  {
+    "id": "gtadb-l437",
+    "category": "landmark",
+    "en": "Palaestra Tower",
+    "zh": "帕莱斯特拉塔",
+    "area": "Vice City",
+    "areaZh": "罪恶城",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L437",
+    "x": 4893.89,
+    "y": 4781.01
+  },
+  {
+    "id": "gtadb-l549",
+    "category": "landmark",
+    "en": "Evergreen Mall Sign",
+    "zh": "常青购物中心招牌",
+    "area": "Waning Sands",
+    "areaZh": "Waning Sands",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L549",
+    "x": 4841.95,
+    "y": 3085.55
+  },
+  {
+    "id": "gtadb-l556",
+    "category": "venue",
+    "en": "The Vault",
+    "zh": "The Vault 夜总会",
+    "area": "Downtown Vice City",
+    "areaZh": "罪恶城市中心",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L556",
+    "x": 4732.86,
+    "y": 4889.14
+  },
+  {
+    "id": "gtadb-l104",
+    "category": "venue",
+    "en": "Effluvia",
+    "zh": "Effluvia 屋顶酒吧",
+    "area": "Ocean Beach",
+    "areaZh": "海洋海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L104",
+    "x": 5866,
+    "y": 4448.75,
+    "description": {
+      "en": "An open-air rooftop bar in Ocean Beach, shown in Rockstar’s An Extended Look.",
+      "zh": "位于海洋海滩的露天屋顶酒吧，曾出现在 Rockstar 的《An Extended Look》前瞻中。"
+    }
+  },
+  {
+    "id": "gtadb-l1429",
+    "category": "landmark",
+    "en": "Gellhorn Roadhouse Sign",
+    "zh": "盖尔霍恩 Roadhouse 招牌",
+    "area": "Port Gellhorn",
+    "areaZh": "盖尔霍恩港",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1429",
+    "x": 1975.99,
+    "y": 3159.05
+  },
+  {
+    "id": "gtadb-l18",
+    "category": "venue",
+    "en": "Sachem",
+    "zh": "萨切姆酒店",
+    "area": "Washington Beach",
+    "areaZh": "华盛顿海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L18",
+    "x": 6096.73,
+    "y": 4478.33
+  },
+  {
+    "id": "gtadb-l35",
+    "category": "venue",
+    "en": "Paramour Hotel",
+    "zh": "帕拉莫尔酒店",
+    "area": "Ocean Beach",
+    "areaZh": "海洋海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L35",
+    "x": 6101.5,
+    "y": 4781.25
+  },
+  {
+    "id": "gtadb-l40",
+    "category": "venue",
+    "en": "Boardwalk Hotel",
+    "zh": "木板道酒店",
+    "area": "Ocean Beach",
+    "areaZh": "海洋海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L40",
+    "x": 6089.5,
+    "y": 4837.75
+  },
+  {
+    "id": "gtadb-l41",
+    "category": "venue",
+    "en": "The Neptune",
+    "zh": "海王星酒店",
+    "area": "Ocean Beach",
+    "areaZh": "海洋海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L41",
+    "x": 6087.25,
+    "y": 4849.75
+  },
+  {
+    "id": "gtadb-l47",
+    "category": "venue",
+    "en": "Cortez Hotel",
+    "zh": "科尔特斯酒店",
+    "area": "Ocean Beach",
+    "areaZh": "海洋海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L47",
+    "x": 6084.0,
+    "y": 4914.0
+  },
+  {
+    "id": "gtadb-l49",
+    "category": "venue",
+    "en": "Atlantis Hotel",
+    "zh": "亚特兰蒂斯酒店",
+    "area": "Ocean Beach",
+    "areaZh": "海洋海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L49",
+    "x": 6081.0,
+    "y": 4926.75
+  },
+  {
+    "id": "gtadb-l393",
+    "category": "venue",
+    "en": "Bitehouse",
+    "zh": "Bitehouse 水边餐厅",
+    "area": "Watson Bay",
+    "areaZh": "沃森湾",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L393",
+    "x": 2492.46,
+    "y": 6814.82
+  },
+  {
+    "id": "gtadb-l569",
+    "category": "venue",
+    "en": "Clarissa Hotel",
+    "zh": "克拉丽莎酒店",
+    "area": "Downtown",
+    "areaZh": "市中心",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L569",
+    "x": 4984.09,
+    "y": 5370.33
+  },
+  {
+    "id": "gtadb-l602",
+    "category": "transport",
+    "en": "Vice Pass Toll Plaza",
+    "zh": "Vice Pass 收费站",
+    "area": "Rialto Islands",
+    "areaZh": "里亚尔托群岛",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L602",
+    "x": 5177.2,
+    "y": 4553.24
+  },
+  {
+    "id": "gtadb-l611",
+    "category": "venue",
+    "en": "Kington Hotel",
+    "zh": "金顿酒店",
+    "area": "Ocean Beach",
+    "areaZh": "海洋海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L611",
+    "x": 6075.15,
+    "y": 4791.76
+  },
+  {
+    "id": "gtadb-l714",
+    "category": "venue",
+    "en": "Rialto Islands Tennis Courts",
+    "zh": "里亚尔托群岛网球场",
+    "area": "Rialto Islands",
+    "areaZh": "里亚尔托群岛",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L714",
+    "x": 5185.56,
+    "y": 4534.35
+  },
+  {
+    "id": "gtadb-l1098",
+    "category": "venue",
+    "en": "Bite",
+    "zh": "Bite 餐厅",
+    "area": "Rockridge",
+    "areaZh": "岩岭区",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1098",
+    "x": 4431.54,
+    "y": 4728.81
+  },
+  {
+    "id": "gtadb-l1469",
+    "category": "venue",
+    "en": "Ocean Beach Tennis Court",
+    "zh": "海洋海滩网球场",
+    "area": "Ocean Beach",
+    "areaZh": "海洋海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1469",
+    "x": 5871.57,
+    "y": 5160.43
+  },
+  {
+    "id": "gtadb-l1470",
+    "category": "venue",
+    "en": "Ocean Beach Waterfront Pool",
+    "zh": "海洋海滩滨水泳池",
+    "area": "Ocean Beach",
+    "areaZh": "海洋海滩",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1470",
+    "x": 5872.86,
+    "y": 5212.79
+  },
+  {
+    "id": "gtadb-l1615",
+    "category": "landmark",
+    "en": "Capri Welcome Sign",
+    "zh": "卡普里欢迎牌",
+    "area": "Capri",
+    "areaZh": "卡普里",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1615",
+    "x": 1886.77,
+    "y": 5290.61
+  },
+  {
+    "id": "gtadb-l1745",
+    "category": "venue",
+    "en": "Chacey's",
+    "zh": "Chacey's 快餐店",
+    "area": "Southside",
+    "areaZh": "南区",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L1745",
+    "x": 4238.57,
+    "y": 6377.2
+  },
+  {
+    "id": "gtadb-l2471",
+    "category": "venue",
+    "en": "Break Inn",
+    "zh": "Break Inn 酒店",
+    "area": "Salton",
+    "areaZh": "索尔顿",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L2471",
+    "x": 4158.75,
+    "y": 5105.15
+  },
+  {
+    "id": "gtadb-l2762",
+    "category": "venue",
+    "en": "Catalan Key Tennis Courts · East",
+    "zh": "卡塔兰岛东侧网球场",
+    "area": "Catalan Key",
+    "areaZh": "卡塔兰岛",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L2762",
+    "x": 4992.34,
+    "y": 6139.44
+  },
+  {
+    "id": "gtadb-l2763",
+    "category": "venue",
+    "en": "Catalan Key Tennis Courts · Northwest",
+    "zh": "卡塔兰岛西北侧网球场",
+    "area": "Catalan Key",
+    "areaZh": "卡塔兰岛",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L2763",
+    "x": 4915.8,
+    "y": 6101.35
+  },
+  {
+    "id": "gtadb-l2764",
+    "category": "venue",
+    "en": "Catalan Key Tennis Courts · Southwest",
+    "zh": "卡塔兰岛西南侧网球场",
+    "area": "Catalan Key",
+    "areaZh": "卡塔兰岛",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L2764",
+    "x": 4929.68,
+    "y": 6131.61
+  },
+  {
+    "id": "gtadb-l3281",
+    "category": "venue",
+    "en": "Conch King",
+    "zh": "Conch King 海螺餐厅",
+    "area": "La Perle",
+    "areaZh": "拉佩尔",
+    "status": "community",
+    "source": "https://map.gtadb.org/#VI,L3281",
+    "x": 4648.43,
+    "y": 4342.4
+  }
+]

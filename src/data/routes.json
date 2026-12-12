@@ -1,0 +1,14 @@
+[
+  {
+    "id": "vice-beach",
+    "zh": "海滩壁画到码头",
+    "en": "Vice Beach to the marina",
+    "markers": ["gtadb-l101", "gtadb-l381", "gtadb-l36", "gtadb-l120"]
+  },
+  {
+    "id": "kalaga",
+    "zh": "卡拉加山到雷奥尼达湖",
+    "en": "Mount Kalaga to Lake Leonida",
+    "markers": ["gtadb-l530", "gtadb-l2939", "gtadb-l1000"]
+  }
+]

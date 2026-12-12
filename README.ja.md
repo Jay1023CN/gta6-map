@@ -2,7 +2,7 @@
 
 <a href="https://gta6.jay23.cn/?lang=ja"><img src="docs/assets/cover.png" width="100%" alt="GTA 6 Map · Leonida Atlas — 自分のサーバーで公開できる、レオニダの非公式マップです。98 か所のスポットと 2 つのコースを 2D・3D で巡り、自分だけのピンを残せます。画面は 9 言語に対応しています。"></a>
 
-<p><a href="README.md">English</a> · <a href="README.zh.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a></p>
+<p><a href="README.en.md">English</a> · <a href="README.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a></p>
 
 # GTA 6 マップ
 

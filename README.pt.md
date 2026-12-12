@@ -2,7 +2,7 @@
 
 <a href="https://gta6.jay23.cn/?lang=pt"><img src="docs/assets/cover.png" width="100%" alt="GTA 6 Map · Leonida Atlas — Atlas não oficial de Leonida para hospedar por conta própria. Explore 98 locais em 2D ou 3D, percorra dois roteiros e salve seus marcadores. Interface em nove idiomas."></a>
 
-<p><a href="README.md">English</a> · <a href="README.zh.md">简体中文</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a></p>
+<p><a href="README.en.md">English</a> · <a href="README.md">简体中文</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a></p>
 
 # Mapa de GTA 6
 

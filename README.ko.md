@@ -2,7 +2,7 @@
 
 <a href="https://gta6.jay23.cn/?lang=ko"><img src="docs/assets/cover.png" width="100%" alt="GTA 6 Map · Leonida Atlas — 직접 호스팅할 수 있는 비공식 레오니다 지도입니다. 98개 장소와 두 가지 코스를 2D와 3D로 둘러보고 나만의 핀을 남겨 보세요. 화면 언어는 9가지를 지원합니다."></a>
 
-<p><a href="README.md">English</a> · <a href="README.zh.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.ru.md">Русский</a></p>
+<p><a href="README.en.md">English</a> · <a href="README.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.ru.md">Русский</a></p>
 
 # GTA 6 지도
 

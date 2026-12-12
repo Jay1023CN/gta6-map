@@ -2,7 +2,7 @@
 
 <a href="https://gta6.jay23.cn/?lang=zh"><img src="docs/assets/cover.png" width="100%" alt="GTA 6 Map · Leonida Atlas — 一张可以自己搭建的 GTA 6 非官方互动地图。收录 98 个社区点位、两条探索路线，支持平面地图、3D 地形和九种界面语言。"></a>
 
-<p><a href="README.md">English</a> · <b>简体中文</b> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a></p>
+<p><a href="README.en.md">English</a> · <b>简体中文</b> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a></p>
 
 # GTA 6 互动地图
 

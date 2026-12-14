@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://gta6.jay23.cn/?lang=en"><img src="docs/assets/cover.png" width="100%" alt="GTA 6 Map · Leonida Atlas — An unofficial, self-hostable atlas of Leonida. Explore 98 community places in 2D or 3D, follow two itineraries and keep your own pins. Nine interface languages."></a>
+<a href="https://gta6.jay23.cn/?lang=en"><img src="docs/assets/banner.svg" width="100%" alt="GTA 6 Map · Leonida Atlas — An unofficial, self-hostable atlas of Leonida. Explore 98 community places in 2D or 3D, follow two itineraries and keep your own pins. Nine interface languages."></a>
 
 <p><b>English</b> · <a href="README.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a></p>
 

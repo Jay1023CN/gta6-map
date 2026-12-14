@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://gta6.jay23.cn/?lang=fr"><img src="docs/assets/cover.png" width="100%" alt="GTA 6 Map · Leonida Atlas — Un atlas non officiel de Leonida à héberger vous-même. Explorez 98 lieux en 2D ou en 3D, suivez deux itinéraires et posez vos repères. Interface en neuf langues."></a>
+<a href="https://gta6.jay23.cn/?lang=fr"><img src="docs/assets/banner.svg" width="100%" alt="GTA 6 Map · Leonida Atlas — Un atlas non officiel de Leonida à héberger vous-même. Explorez 98 lieux en 2D ou en 3D, suivez deux itinéraires et posez vos repères. Interface en neuf langues."></a>
 
 <p><a href="README.en.md">English</a> · <a href="README.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a></p>
 

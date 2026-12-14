@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">GTA 6 Map · Leonida Atlas</title>
+<desc id="desc">An unofficial, self-hostable atlas of Leonida: 98 community places, two routes, 2D and 3D, nine interface languages. Map pins pulse and a dashed route runs from Mount Kalaga to Leonida Lake.</desc>
+<defs>
+<clipPath id="gclip"><path d="M700 0 H1280 V360 H600 Z"/></clipPath><linearGradient id="gsea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d315a"/><stop offset="1" stop-color="#1d0f2c"/></linearGradient>
+<linearGradient id="gland" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a2a55"/><stop offset="1" stop-color="#3e1838"/></linearGradient><linearGradient id="gbg" x1="0" x2="1"><stop offset="0" stop-color="#1d0f2c"/><stop offset="1" stop-color="#2a1538"/></linearGradient>
+</defs>
+<style>
+.r1,.r2,.r3,.r4,.r5{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.r2{animation-delay:.12s}.r3{animation-delay:.24s}.r4{animation-delay:.36s}.r5{animation-delay:.5s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.fb{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+.pu2{animation-delay:.8s}.pu3{animation-delay:1.6s}
+@keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+.route{stroke-dasharray:6 8;animation:route 1.4s linear infinite}
+@keyframes route{to{stroke-dashoffset:-28}}
+.bob{animation:bob 3.2s ease-in-out infinite}.bo2{animation-delay:-1s}.bo3{animation-delay:-2.1s}
+@keyframes bob{0%,100%{transform:none}50%{transform:translateY(-5px)}}
+.sea{animation:sea 10s linear infinite}
+@keyframes sea{to{transform:translateX(-60px)}}
+.walker{animation:walk 6s ease-in-out infinite}
+@keyframes walk{0%{transform:translate(0,0)}50%{transform:translate(30px,38px)}100%{transform:translate(0,0)}}
+.glow{animation:glow 3s ease-in-out infinite}@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}</style>
+<rect width="1280" height="360" fill="url(#gbg)"/>
+<g clip-path="url(#gclip)">
+<rect x="600" width="680" height="360" fill="url(#gsea)"/>
+<g class="sea" opacity=".55"><path d="M620 60 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M620 140 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M620 220 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M620 300 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M690 60 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M690 140 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M690 220 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M690 300 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M760 60 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M760 140 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M760 220 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M760 300 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M830 60 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M830 140 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M830 220 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M830 300 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M900 300 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M970 300 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M1040 300 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M1110 300 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M1180 300 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M1250 300 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M1320 60 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M1320 140 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M1320 220 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/><path d="M1320 300 q10 -4 20 0 t20 0" fill="none" stroke="#5d99a8" stroke-width="1.4"/></g>
+<path d="M800 0 H1280 V150 C1250 190 1222 232 1204 280 C1190 316 1164 340 1124 354 C1094 342 1082 302 1062 272 C1032 228 992 202 962 172 C932 142 884 122 852 82 C832 52 812 26 800 0 Z" fill="url(#gland)" stroke="#5d99a8" stroke-width="3"/>
+<ellipse cx="1052" cy="346" rx="16" ry="6" fill="#3e1838" stroke="#5d99a8" stroke-width="2"/>
+<ellipse cx="1012" cy="338" rx="12" ry="5" fill="#3e1838" stroke="#5d99a8" stroke-width="2"/>
+<ellipse cx="978" cy="332" rx="9" ry="4" fill="#3e1838" stroke="#5d99a8" stroke-width="2"/>
+<path d="M1070 64 l22 -30 l22 30 M1060 70 q32 -16 64 0 M1050 80 q42 -20 84 0" fill="none" stroke="#b8496e" stroke-width="2"/>
+<ellipse cx="1154" cy="146" rx="30" ry="17" fill="#2d315a"/>
+<path d="M1092 58 C1120 90 1100 112 1140 136" fill="none" stroke="#dfd6b3" stroke-width="3.5" stroke-linecap="round" class="route"/>
+<g class="walker"><circle cx="1096" cy="70" r="6" fill="#dfd6b3" stroke="#fff" stroke-width="2"/></g>
+<circle class="pulse pu1" cx="1196" cy="262" r="15" fill="none" stroke="#5d99a8" stroke-width="2"/><g class="bob bo1"><circle cx="1196" cy="262" r="15" fill="#dfd6b3" stroke="#5d99a8" stroke-width="2.5"/><text x="1196" y="267" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="800" fill="#1d0f2c" text-anchor="middle">12</text></g><circle class="pulse pu2" cx="1168" cy="214" r="15" fill="none" stroke="#5d99a8" stroke-width="2"/><g class="bob bo2"><circle cx="1168" cy="214" r="15" fill="#dfd6b3" stroke="#5d99a8" stroke-width="2.5"/><text x="1168" y="219" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="800" fill="#1d0f2c" text-anchor="middle">4</text></g><circle class="pulse pu3" cx="1006" cy="196" r="15" fill="none" stroke="#5d99a8" stroke-width="2"/><g class="bob bo3"><circle cx="1006" cy="196" r="15" fill="#dfd6b3" stroke="#5d99a8" stroke-width="2.5"/><text x="1006" y="201" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="800" fill="#1d0f2c" text-anchor="middle">3</text></g><g class="bob bo1"><rect x="921" y="141" width="18" height="18" rx="3" transform="rotate(45 930 150)" fill="#b8496e" stroke="#dfd6b3" stroke-width="2.5"/></g><g class="bob bo2"><rect x="1111" y="291" width="18" height="18" rx="3" transform="rotate(45 1120 300)" fill="#b8496e" stroke="#dfd6b3" stroke-width="2.5"/></g><circle class="pulse pu3" cx="1230" cy="180" r="15" fill="none" stroke="#5d99a8" stroke-width="2"/><g class="bob bo3"><circle cx="1230" cy="180" r="15" fill="#dfd6b3" stroke="#5d99a8" stroke-width="2.5"/><text x="1230" y="185" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="800" fill="#1d0f2c" text-anchor="middle">2</text></g><g class="bob bo1"><rect x="871" y="87" width="18" height="18" rx="3" transform="rotate(45 880 96)" fill="#b8496e" stroke="#dfd6b3" stroke-width="2.5"/></g>
+<line x1="700" y1="0" x2="600" y2="360" stroke="#b8496e" stroke-width="2"/>
+</g>
+<g class="r1"><rect x="72" y="70" width="30" height="2.5" fill="#b8496e"/><text x="112" y="78" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#b8496e" letter-spacing="3">GTA 6 MAP · UNOFFICIAL</text></g>
+<text x="68" y="160" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="78" font-weight="800" fill="#dfd6b3" class="r2" textLength="300" lengthAdjust="spacingAndGlyphs">Leonida</text>
+<text x="380" y="160" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="78" font-weight="800" fill="#b8496e" class="r2 glow" textLength="198" lengthAdjust="spacingAndGlyphs">Atlas</text>
+<text x="72" y="210" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="500" fill="#bab4a4" class="r3">Self-hostable interactive atlas · open source</text>
+<rect class="r3" x="72" y="236" width="506" height="1.5" fill="#3e2a4f"/>
+<g class="r4"><rect x="72" y="276" width="109" height="30" rx="15" fill="#ffffff0d" stroke="#5d99a8" stroke-width="1.5"/>
+<text x="127" y="296.04" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#dfd6b3" text-anchor="middle">98 PLACES</text>
+<rect x="189" y="276" width="101" height="30" rx="15" fill="#ffffff0d" stroke="#5d99a8" stroke-width="1.5"/>
+<text x="240" y="296.04" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#dfd6b3" text-anchor="middle">2 ROUTES</text>
+<rect x="299" y="276" width="82" height="30" rx="15" fill="#ffffff0d" stroke="#5d99a8" stroke-width="1.5"/>
+<text x="339" y="296.04" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#dfd6b3" text-anchor="middle">2D + 3D</text>
+<rect x="388" y="276" width="131" height="30" rx="15" fill="#ffffff0d" stroke="#5d99a8" stroke-width="1.5"/>
+<text x="454" y="296.04" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#dfd6b3" text-anchor="middle">9 LANGUAGES</text></g>
+</svg>
